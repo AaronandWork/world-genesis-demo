@@ -13,3 +13,5 @@
 本作使用 TRAE 辅助Godot开发：把每个玩法拆成操作、声画反馈、模拟结果三层，在每一轮交互中逐项验收；自然、生计、经济、治理、知识与观念、历史六大模拟层，地理与气候、资源与生态等18个子系统相互耦合，形成了一个自我运行的复杂的世界。
 
 [直接下载 Windows x64](https://github.com/AaronandWork/world-genesis-demo/releases/latest/download/WorldGenesis-Demo-1-Windows-x64.zip)。解压后双击 WorldGenesis.exe。
+
+当前试玩包 0.1.4（2026 年 12 月 6 日）：入夜后居民各自回家歇息，也有人守夜、夜聚、连夜劳作，兽类回巢或整夜游荡；16 倍、64 倍、256 倍推演都更快；接管生灵松手后单位留在原地。
