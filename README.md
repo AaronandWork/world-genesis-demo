@@ -14,4 +14,4 @@
 
 [直接下载 Windows x64](https://github.com/AaronandWork/world-genesis-demo/releases/latest/download/WorldGenesis-Demo-1-Windows-x64.zip)。解压后双击 WorldGenesis.exe。
 
-当前试玩包 0.1.4（2026 年 12 月 6 日）：入夜后居民各自回家歇息，也有人守夜、夜聚、连夜劳作，兽类回巢或整夜游荡；16 倍、64 倍、256 倍推演都更快；接管生灵松手后单位留在原地。
+当前试玩包 0.1.5（2026 年 12 月 7 日）：夜晚变短，约六成居民夜里仍在守夜、夜聚或连夜劳作；睡觉的人进屋或就地躺下；兽类夜里回巢或整夜游荡。16 倍、64 倍、256 倍推演都更快；接管生灵松手后单位留在原地。
