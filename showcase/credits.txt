@@ -1,0 +1,261 @@
+世界演化 · 从海岸到星环　Demo 1.0.3
+
+海报采用游戏 0.8.0 的海棠岭轨道电梯原景。网站及新版导览取自不同开发阶段的游戏实机录制，包括定点回看、演示世界、慢镜头及加速片段。网站中的图谱与素材来自《世界演化》。
+配乐收录游戏中十八曲。原曲转为 MP3，片中音乐与音效节选、剪辑、混音。片中配乐包括 The Parting、Five Armies、Long Road Ahead 等，Kevin MacLeod，CC BY 4.0。各段录音沿用各自许可，0 A.D. 音乐及其转码副本采用 CC BY-SA 3.0。具体来源如下。
+世界演化 · 山野与人声
+
+0 A.D. audio and music © Wildfire Games, https://www.wildfiregames.com/
+Music: As Seasons Change; Only 300 Stood. 0 A.D. Original Soundtrack — Omri Lahav and contributors. https://play0ad.com/media/music/
+These recordings and their redistributed copies are available under Creative Commons Attribution-ShareAlike 3.0, https://creativecommons.org/licenses/by-sa/3.0/. Ambient loops re-encoded with a short wrap crossfade. Music and effects use in-game gain, positioning and fades. Source paths below.
+
+meadow.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/ambient/dayscape/day_temperate_gen_01.ogg
+wind.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/ambient/weather/wind_11.ogg
+river.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/ambient/water/river_med_21.ogg
+village.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/ambient/building/amb_trade_10.ogg
+leaves.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/ambient/weather/windleaves_10.ogg
+peace.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/music/As_Seasons_Change.ogg
+war.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/music/Only_300_Stood.ogg
+sheep0.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/actor/fauna/animal/sheep_10.ogg
+sheep1.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/actor/fauna/animal/sheep_11.ogg
+step0.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/actor/singlesteps/fs_grass2.ogg
+step1.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/actor/singlesteps/fs_grass3.ogg
+step2.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/actor/singlesteps/fs_grass7.ogg
+wood0.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/resource/construction/con_wood_02.ogg
+wood1.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/resource/construction/con_wood_07.ogg
+chop0.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/resource/lumbering/lumber_tree_06.ogg
+chop1.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/resource/lumbering/lumber_tree_08.ogg
+pain0.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/actor/human/death/male_death_03.ogg
+pain1.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/actor/human/death/female_death_04.ogg
+pain2.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/actor/human/death/male_death_12.ogg
+pain3.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/actor/human/death/female_death_02.ogg
+call0.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/voice/latin/civ/civ_male_attack_1.ogg
+work0.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/voice/latin/civ/civ_male_work_land_1.ogg
+meet0.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/voice/latin/civ/civ_male_gather_together_1.ogg
+call1.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/voice/latin/civ/civ_female_attack_1.ogg
+work1.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/voice/latin/civ/civ_female_work_land_1.ogg
+meet1.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/voice/latin/civ/civ_female_gather_together_1.ogg
+call2.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/voice/persian/civ/civ_male_attack_1.ogg
+work2.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/voice/persian/civ/civ_male_work_land_1.ogg
+meet2.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/voice/persian/civ/civ_male_gather_1.ogg
+call3.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/voice/persian/civ/civ_female_attack_1.ogg
+work3.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/voice/persian/civ/civ_female_work_land_1.ogg
+meet3.ogg  https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/voice/persian/civ/civ_female_gather_1.ogg
+
+Crowd Shouting/Speaking Ambience by StarNinjas, CC0. Edited for looping. https://opengameart.org/content/crowd-shoutingspeaking-ambience
+
+wolf.ogg — Wolf howls.ogg — U.S. Fish and Wildlife Service, via Wikimedia Commons — Public domain  — https://commons.wikimedia.org/wiki/File:Wolf_howls.ogg — excerpt, fades, mono and level adjustment.
+deer.ogg — Red Deer Cervus elaphus — thibautv — no rights reserved https://creativecommons.org/publicdomain/zero/1.0/ — https://www.inaturalist.org/observations/408681506 — excerpt, fades, mono and level adjustment.
+fox.ogg — Red Fox Vulpes vulpes — Scott W. Gavins — (c) Scott W. Gavins, some rights reserved (CC BY) https://creativecommons.org/licenses/by/4.0/ — https://www.inaturalist.org/observations/414395707 — excerpt, fades, mono and level adjustment.
+heron.ogg — Ardea Ardea cinerea — Yves Bas — (c) Yves Bas, some rights reserved (CC BY) https://creativecommons.org/licenses/by/4.0/ — https://www.inaturalist.org/observations/417899087 — excerpt, fades, mono and level adjustment.
+
+rustle.ogg — Wildfire Games, CC BY-SA 3.0 — https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/resource/foraging/leaves_02.ogg
+
+shore.ogg — Wildfire Games, CC BY-SA 3.0 — https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/ambient/water/wave_21.ogg
+
+splash.ogg — Water Splash and sand footsteps, peludo, CC0 — https://opengameart.org/content/water-splash-and-sand-footsteps — mono excerpt with low-cut filter.
+
+stone.ogg — Wildfire Games, CC BY-SA 3.0 — https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/resource/mining/mine_stone_07.ogg
+
+metal.ogg — Wildfire Games, CC BY-SA 3.0 — https://raw.githubusercontent.com/0ad/0ad/61a3b9507d974084e6badb88a0826bd89a6d5b8b/binaries/data/mods/public/audio/resource/mining/mine_metal_01.ogg
+
+
+V0.41 山野造物操作拟音
+field_thunder、field_rain — Gregor Quendel，Free General Ambience Sounds，CC BY-SA 4.0。实录雷声与雨落木屋顶，截段、调整电平及淡变。https://opengameart.org/content/free-general-ambience-sounds
+field_fire — AntumDeluge，Fire Crackling，CC0；壁炉燃烧声截段。https://opengameart.org/content/fire-crackling/
+field_paper — Voltiment555，Book Flip Sounds，CC0；纸页声截段。https://opengameart.org/content/book-flip-sounds
+field_wind、field_stream、field_surf、field_leaves — 上列 Wildfire Games 风、水和树叶素材，CC BY-SA 3.0；截段、调整电平和淡变。
+field_impact — Gregor Quendel 的雷声、Wildfire Games 的岩石声与 Jan Schupke 的皮靴落地声的游戏拟音混录；此混音按 CC BY-SA 4.0 发布。来源分别见上文及 client/combat_audio/CREDITS.md。field_flight 将同一风声实录与 artisticdude 录下的挥杆声衔接，按 CC BY-SA 3.0 发布。
+https://creativecommons.org/licenses/by-sa/4.0/  https://creativecommons.org/licenses/by-sa/3.0/  https://creativecommons.org/publicdomain/zero/1.0/
+
+V0.41.1 撞击与断梁
+impact-bedrock — Gregor Quendel 雷声、Wildfire Games 岩石敲击与 Jan Schupke 落地拟音，剪切、变速与分层混录，CC BY-SA 4.0。impact-timber — Wildfire Games 斧击与建筑木料录音，剪切与分层混录，CC BY-SA 3.0。源链接及作者见上文与 client/combat_audio/CREDITS.md。
+
+V0.41.2 地鸣与笔意
+impact-earthroll — 基于上一版 impact-bedrock 的岩击与落地录音，并使用 Gregor Quendel 的实录雷声重新选择持续段，剪切、分频、变速与立体声混录。CC BY-SA 4.0。https://opengameart.org/content/free-general-ambience-sounds
+
+V0.41.3 活笔与沉响
+meteor-groundfall — Gregor Quendel 实录雷声与 Jan Schupke（Vehicle）皮靴落地实物录音。重新截取低频段、变速、滤波及分层混录，CC BY-SA 4.0。https://opengameart.org/content/free-general-ambience-sounds　https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library
+meteor-approach — Wildfire Games 的风声录音，截取、变速与渐变，CC BY-SA 3.0。源链接见 wind.ogg。制作脚本 tools/prepare_meteor_thud.py。
+
+V0.41.4 落星
+meteor-groundfall — 在同一组已署名的 Gregor Quendel 雷暴与 Jan Schupke 靴子落地录音上重混。加入实录雷击的中频起音、近场轰声与立体声限幅。沿用 CC BY-SA 4.0。
+weather-thunder / weather-rain — Gregor Quendel 实录雷暴与屋顶降雨，分别剪辑为近雷与持续雨声，CC BY-SA 4.0。weather-rime — Wildfire Games 的自然风声剪辑，CC BY-SA 3.0。原作者与链接见上文。
+
+世界演化 · Demo 1 配乐
+Music by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+Source catalogue https://incompetech.com/music/royalty-free/music.html
+Changes: converted to Vorbis, gain balanced, mixed and crossfaded during gameplay.
+
+The Parting — Kevin MacLeod (incompetech.com) · USUAN1100638
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Parting.mp3
+
+Artifact — Kevin MacLeod (incompetech.com) · USUAN1100324
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/Artifact.mp3
+
+Thatched Villagers — Kevin MacLeod (incompetech.com) · USUAN1100720
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/Thatched%20Villagers.mp3
+
+Angevin — Kevin MacLeod (incompetech.com) · USUAN1200110
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/Angevin.mp3
+
+Windswept — Kevin MacLeod (incompetech.com) · USUAN1100757
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/Windswept.mp3
+
+Industrial Revolution — Kevin MacLeod (incompetech.com) · USUAN1100811
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/Industrial%20Revolution.mp3
+
+Silver Blue Light — Kevin MacLeod (incompetech.com) · USUAN1100718
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/Silver%20Blue%20Light.mp3
+
+Dreams Become Real — Kevin MacLeod (incompetech.com) · USUAN1500027
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreams%20Become%20Real.mp3
+
+Floating Cities — Kevin MacLeod (incompetech.com) · USUAN1600018
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/Floating%20Cities.mp3
+
+Frozen Star — Kevin MacLeod (incompetech.com) · USUAN1100356
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/Frozen%20Star.mp3
+
+Shenyang — Kevin MacLeod (incompetech.com) · USUAN1600066
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/Shenyang.mp3
+
+The Snow Queen — Kevin MacLeod (incompetech.com) · USUAN1100872
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Snow%20Queen.mp3
+
+Long Road Ahead — Kevin MacLeod (incompetech.com) · USUAN1100588
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Road%20Ahead.mp3
+
+At Rest — Kevin MacLeod (incompetech.com) · USUAN1100748
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/At%20Rest.mp3
+
+Teller of the Tales — Kevin MacLeod (incompetech.com) · USUAN1400020
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/Teller%20of%20the%20Tales.mp3
+
+Five Armies — Kevin MacLeod (incompetech.com) · USUAN1100875
+https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five%20Armies.mp3
+
+
+# 战场实录拟音
+
+- artisticdude 的 [Swishes Sound Pack](https://opengameart.org/content/swishes-sound-pack)，CC0。取自 swish-3、7、9，作者以木棍、衣架录制挥动声。
+- Jan Schupke（Vehicle）的 [Fantasy Weapons and Apparel SFX Library](https://opengameart.org/content/fantasy-weapons-and-apparel-sfx-library)，CC0。使用 sword-knife-clash-15、21、08，boots-leather-jump-01、02、03 和 belt-buckle-02、03、05。作者提供 44.1 kHz、16 bit 的实物录音。
+- 剪去多余静音，保留瞬态与短尾音。命中层使用金属与皮靴录音，倒地层使用皮靴和带扣录音。每类三组。制作脚本为 tools/prepare_combat_foley.py。
+
+
+世界演化 · 潮汐与阵线
+战场美术与原声来源
+
+世界场景的建筑、地貌、树冠、道路、季节覆盖、工场热气与街灯光晕由本项目生成。五组着色数据根据程序噪声和地貌函数计算。
+
+0.6.0 新增小组接替、卧倒与起身等动作，服装细节、履带动画、掩体、地表、尾流和水雾均为项目原创。动作声音沿用本项目原有录音素材，按地面接触、起停和位置混音。
+
+0.5.0 的衣装、旗帜、骑乘、工坊、地标、机械、时代载具和动作由本项目生成。战场使用 0.4.1 已收录的环境、行进、引擎、衣物和冲击录音，并按本局角色与位置重新调度。下列署名及来源沿用风雪前线记录。
+
+新增素材选用 CC0 1.0，保留作者和作品页面便于复核。旧有配乐和声音沿用原版随附说明。
+https://creativecommons.org/publicdomain/zero/1.0/
+
+一  三维美术与表面
+人物、车辆、飞行器、船只、植被、骨架姿态与烟团密度场由《世界演化》工程独立制作。
+下列表面纹理来自 Poly Haven，运行时用于衣物、涂装、路面、雪地与泥土，直接采样或在材质中叠加。
+https://polyhaven.com/license
+Metal Plate  ·  alloy-Diffuse, alloy-nor_gl
+https://polyhaven.com/a/metal_plate
+Worn Asphalt  ·  tar-Diffuse, tar-nor_gl
+https://polyhaven.com/a/worn_asphalt
+Snow Field Aerial  ·  snow-Diffuse, snow-nor_gl
+https://polyhaven.com/a/snow_field_aerial
+Dirt Aerial 03  ·  soil-Diffuse
+https://polyhaven.com/a/dirt_aerial_03
+
+二  声音
+25 个作品页面，31 份样本，85 条游戏音频。单声道素材按镜头位置分配左右声道。
+剪辑处理包含截取、去除直流偏移、频段调整、音量匹配、分层、变速及循环交叉淡化。爆响包括公开录制的烟花、远处回声和冲击拟音。这些声音只用于游戏表现。
+
+AbuNijmeh  ·  breath
+https://freesound.org/people/AbuNijmeh/sounds/319103/
+alienistcog  ·  spin
+https://freesound.org/people/alienistcog/sounds/125169/
+amholma  ·  hull, splash, tide
+https://freesound.org/people/amholma/sounds/376801/
+BlondPanda  ·  web
+https://freesound.org/people/BlondPanda/sounds/778079/
+BlondPanda  ·  web
+https://freesound.org/people/BlondPanda/sounds/778082/
+BMacZero  ·  tick
+https://opengameart.org/content/metal-impact-sounds
+CHallSmith  ·  burst, far, splash, whiteout
+https://freesound.org/people/CHallSmith/sounds/870734/
+cognito perceptu  ·  rattle
+https://freesound.org/people/cognito%20perceptu/sounds/88422/
+craigsmith  ·  roadnoise
+https://freesound.org/people/craigsmith/sounds/438111/
+DAVESTALKER  ·  go, idle
+https://freesound.org/people/DAVESTALKER/sounds/443319/
+gpag1  ·  pass
+https://freesound.org/people/gpag1/sounds/392486/
+iwanPlays  ·  burst, crumb, whiteout
+https://freesound.org/people/iwanPlays/sounds/567249/
+kooust  ·  burst, far, heavy, splash
+https://freesound.org/people/kooust/sounds/546832/
+kyles  ·  street
+https://freesound.org/people/kyles/sounds/452629/
+kyles  ·  breeze
+https://freesound.org/people/kyles/sounds/451953/
+loganzsound  ·  burst, crumb
+https://freesound.org/people/loganzsound/sounds/843339/
+Mihacappy  ·  diesel, hull
+https://freesound.org/people/Mihacappy/sounds/840649/
+NenadSimic  ·  burst, heavy, whiteout
+https://opengameart.org/content/muffled-distant-explosion
+Nox_Sound  ·  trail
+https://freesound.org/people/Nox_Sound/sounds/530589/
+Rudmer_Rotteveel  ·  burst, far
+https://freesound.org/people/Rudmer_Rotteveel/sounds/334041/
+soundofsong  ·  cinder
+https://freesound.org/people/soundofsong/sounds/650574/
+Spring Spring  ·  burst
+https://opengameart.org/content/mechanical-explosion
+Tabasco  ·  burst, heavy, report
+https://opengameart.org/content/gunshot-sounds
+unfa  ·  air, pass, sweep, whiteout
+https://freesound.org/people/unfa/sounds/168078/
+xkeril  ·  snow
+https://freesound.org/people/xkeril/sounds/611277/
+
+三  参考与边界
+公开实机只作为构图、动作与视听节奏的研究参考，未使用参考游戏的文件。
+https://store.steampowered.com/app/5246700/Defilade/
+
+1.0.2 新增录音
+
+素材按 CC0 1.0 提供，许可见 https://creativecommons.org/publicdomain/zero/1.0/
+现场录音经过剪辑、滤波、音量调整。夜景、港口和接战底声采用头尾交叉淡化。电台英文对白为通联氛围，不代表本局部队的实时台词或战果。
+ShangusBurger  ·  charge0, shout2
+https://freesound.org/people/ShangusBurger/sounds/764267/
+florianreichelt  ·  charge1, shout0, battleline
+https://freesound.org/people/florianreichelt/sounds/563011/
+Volonda  ·  shout1
+https://freesound.org/people/Volonda/sounds/439516/
+qubodup  ·  radio0
+https://freesound.org/people/qubodup/sounds/854482/
+qubodup  ·  radio1, radio2, radio3, squelch
+https://freesound.org/people/qubodup/sounds/855900/
+qubodup  ·  ack0
+https://freesound.org/people/qubodup/sounds/67661/
+qubodup  ·  ack1
+https://freesound.org/people/qubodup/sounds/67662/
+qubodup  ·  ack2
+https://freesound.org/people/qubodup/sounds/67636/
+qubodup  ·  firecom
+https://freesound.org/people/qubodup/sounds/67631/
+OwlStorm  ·  cricket
+https://freesound.org/people/OwlStorm/sounds/320145/
+widgetstudios  ·  woodsnight
+https://freesound.org/people/widgetstudios/sounds/532301/
+Kinoton  ·  mooring
+https://freesound.org/people/Kinoton/sounds/561815/
+
+1.0.3 中的引力透镜、旋风、海浪和碎屑为程序生成，音效沿用上述录音。
+

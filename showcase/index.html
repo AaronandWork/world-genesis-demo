@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>世界演化 · 从海岸到星环</title>
+<meta name="theme-color" content="#0a161e"><meta name="description" content="你创造世界，文明书写历史。看 112 秒实机导览，拖动一座城的千日历史，沿着科技树走向六座奇观。">
+<meta property="og:title" content="世界演化 · WORLD GENESIS"><meta property="og:description" content="你创造世界，文明书写历史。"><meta property="og:image" content="https://aaronandwork.github.io/world-genesis-demo/showcase/media/poster.jpg">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css"><link rel="preload" href="media/harbour.jpg" as="image">
+<script defer src="atlas.js"></script><script defer src="site.js"></script></head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="triangle" viewBox="0 0 24 24"><path fill="currentColor" d="M6 3 21 12 6 21Z"/></symbol><symbol id="pause" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="3.5" d="M8 4v16m8-16v16"/></symbol><symbol id="full" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol></svg>
+<header><a class="brand" href="#home"><img src="mark.svg" alt=""><span>WORLD GENESIS</span></a>
+<nav aria-label="目录"><a href="#scenes">实机长卷</a><a href="#research">科技树</a><a href="#marvels">六大奇观</a><button data-music>音乐鉴赏</button><a href="#play">试玩指南</a></nav>
+<button id="sound" aria-pressed="false" title="开启音乐和操作音效"><i></i><i></i><i></i><i></i><i></i><span>声音关</span></button></header>
+<main>
+<section id="home" class="home">
+<video id="bay" muted loop playsinline preload="none" poster="media/harbour.jpg" aria-hidden="true"></video>
+<div class="veil"></div>
+<div class="title">
+<h1>世界演化</h1><div class="english"><i></i>WORLD GENESIS<i></i></div>
+<p>你创造世界，文明书写历史</p>
+<button data-film="film" class="start"><span class="round"><svg><use href="#triangle"/></svg></span><span>观看实机导览<small>01:52</small></span></button>
+</div>
+<div class="caption"><button id="motion" aria-label="暂停运镜"><svg><use href="#pause"/></svg></button><span>海棠岭沿岸<small>主菜单实景</small></span></div>
+<div class="base"><span>文明演化沙盒</span><b></b><span>DEMO 1.0.3</span></div>
+<a class="scroll" href="#scenes" aria-label="浏览实机长卷"><i></i></a>
+</section>
+<section id="scenes" class="inset">
+<div class="sectionTitle"><div><div class="eyebrow">FIELD NOTES</div><h2>实机长卷</h2></div>
+<div class="navline" id="chapters"><button data-scene="city" aria-pressed="true">城镇生长</button><button data-scene="hand">创造与毁灭</button><button data-scene="war">现代交战</button><button data-scene="story">人间纪事</button></div></div>
+<div id="sceneContent"></div>
+</section>
+<section id="research" class="inset">
+<div class="sectionTitle"><div><div class="eyebrow">THE TREE OF KNOWLEDGE</div><h2>文明科技树</h2></div>
+<div class="navline"><button id="lineage" aria-pressed="true">时代传承 <small>72</small></button><button id="industry">行业工艺 <small>120</small></button></div></div>
+<div class="tools"><div id="branch"></div><label class="search"><span>查找</span><input id="query" type="search" placeholder="轨道电梯、蒸汽机…" autocomplete="off" aria-label="查找技术"><div id="matches"></div></label></div>
+<div class="atlas">
+<div class="graph" id="graph" tabindex="0" aria-label="科技关系图，可左右滚动或拖动查看"><div id="network"></div></div>
+<aside id="inspector" aria-live="polite"></aside>
+</div>
+<div class="legend"><span>拖动图谱，点节点追溯前置技术</span><span><i></i>可选路径 <i class="gold"></i>当前路线</span></div>
+</section>
+<section id="marvels" class="inset">
+<div class="sectionTitle"><div><div class="eyebrow">BEYOND THE SKYLINE</div><h2>六大奇观</h2></div><button class="link" data-film="wonders"><svg><use href="#triangle"/></svg>奇观巡游 <small>01:36</small></button></div>
+<div class="wonders"><div id="wonder-stage"></div><div id="wonder-list"></div></div>
+</section>
+<section id="play" class="inset">
+<div class="finish"><button class="poster" data-picture="poster" aria-label="查看海报"><img src="media/poster.jpg" loading="lazy" alt="世界演化，雪城的轨道电梯"></button>
+<div><div class="eyebrow">WORLD GENESIS &nbsp; / &nbsp; DEMO 1.0.3</div>
+<h2>从一段河岸开始</h2>
+<p>解压后双击 <em>WorldGenesis.exe</em>，从「新手教程」进入。也可以新建星球，指定各地的文明起点，或从一片无人之地开始。</p>
+<dl><dt>降落</dt><dd>Tab 切换城镇，Enter 落地，P 回到星球。</dd>
+<dt>观察</dt><dd>Y 回看城市，F6 查科技，X 观战，F2 翻阅编年史。</dd><dt>干预</dt><dd>从「常用」选神力，左键按住预览，松手生效。破坏前用 Ctrl + S 保存。</dd></dl>
+<a class="download" href="https://github.com/AaronandWork/world-genesis-demo/releases/download/demo-1.0.3-showcase/WorldGenesis-Demo-1-Windows-x64.zip">下载 Windows 试玩版 <small>64 位 · ZIP</small></a>
+<div class="meta"><a href="guide.txt" target="_blank">操作说明</a><a href="SHA256SUMS.txt" target="_blank">文件校验</a><a href="https://github.com/AaronandWork/world-genesis-demo/releases/tag/demo-1.0.3-showcase" target="_blank" rel="noopener">发布页</a><button data-music>音乐鉴赏</button></div>
+</div></div>
+</section>
+</main><footer><img src="mark.svg" alt=""><p>短片与图集取自《世界演化》不同开发阶段的实机记录，包含拍摄存档、加速回看和慢镜。网页可体验部分规则，完整模拟在 Windows 试玩版运行。<br>首次建图需要等待，复杂世界的推演速度可能低于所选档位。</p><a href="credits.txt" target="_blank">素材与声音署名</a></footer>
+<dialog id="cinema"><div class="bar"><span id="now"></span><button data-close aria-label="关闭播放器">关闭　×</button></div><video controls playsinline id="movie" preload="none"></video><div id="jumps"></div></dialog>
+<dialog id="still"><div class="bar"><span id="label"></span><button data-close aria-label="关闭大图">关闭　×</button></div><img alt=""></dialog>
+<dialog id="album"><div class="bar"><span>音乐鉴赏　·　十八首游戏原声</span><button data-close aria-label="关闭音乐鉴赏">关闭　×</button></div><div class="listen"><div class="record"><h3 id="songName"></h3><span class="hint" id="artist"></span><audio id="player" controls preload="none"></audio><div class="line"><button id="prev">上一首</button><button id="next">下一首</button></div></div><div id="tracks"></div></div></dialog>
+</body></html>

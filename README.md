@@ -1,4 +1,10 @@
-# 世界演化 · 公开试玩
+# 世界演化 · 从海岸到星环
+
+[Demo 1.0.3 实机导览、科技树、原声与 Windows 下载](https://aaronandwork.github.io/world-genesis-demo/showcase/)
+
+你创造世界，文明书写历史。
+
+## 历史版本 0.1.11
 
 [观看实机片段并下载 Windows 试玩包](https://aaronandwork.github.io/world-genesis-demo/)
 
@@ -12,6 +18,7 @@
 
 本作使用 TRAE 辅助Godot开发：把每个玩法拆成操作、声画反馈、模拟结果三层，在每一轮交互中逐项验收；自然、生计、经济、治理、知识与观念、历史六大模拟层，地理与气候、资源与生态等18个子系统相互耦合，形成了一个自我运行的复杂的世界。
 
-[直接下载 Windows x64](https://github.com/AaronandWork/world-genesis-demo/releases/latest/download/WorldGenesis-Demo-1-Windows-x64.zip)。解压后双击 WorldGenesis.exe。
+[直接下载 Windows x64](https://github.com/AaronandWork/world-genesis-demo/releases/download/demo-1.0.10/WorldGenesis-Demo-1-Windows-x64.zip)。解压后双击 WorldGenesis.exe。
 
-当前试玩包 0.1.11（2026 年 12 月 8 日）：一间房最多两层床位，不再把几十张床塞进同一栋；缺房时每个月都张罗盖房，工地半年没有进展就撤掉重选，找地范围扩大到整个辖区，缺房时农户也来搭手。上一版的炸毁后不再沿旧路走、推演不死、人口增长、劳作动画、白天行程、睡眠表现与行走连续性一并保留。
+历史试玩包 0.1.11（2026 年 12 月 8 日）：一间房最多两层床位，不再把几十张床塞进同一栋；缺房时每个月都张罗盖房，工地半年没有进展就撤掉重选，找地范围扩大到整个辖区，缺房时农户也来搭手。上一版的炸毁后不再沿旧路走、推演不死、人口增长、劳作动画、白天行程、睡眠表现与行走连续性一并保留。
+
